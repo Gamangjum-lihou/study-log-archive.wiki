@@ -9,16 +9,15 @@
 ## 참여 기간
 참여하는 기간에 제한은 없으나 동기부여를 위해, 일정 기간만 참여할 수 있는 분들을 위해 1년을 3개월 단위의 기간으로 나누어 분기별로 진행합니다.
 
-- First quarter: 1월 - 3월
-- Second quarter: 4월 - 6월
-- Third quarter: 7월 - 9월
-- Fourth quarter: 10월 - 12월
+- 1st quarter: 1월 - 3월
+- 2nd quarter: 4월 - 6월
+- 3rd quarter: 7월 - 9월
+- 4th quarter: 10월 - 12월
 
 <br />
 
 ## 참여 방법
-**Github Link**: [Study Log Archive Repository](https://github.com/Gamangjum-lihou/study-log-archive)
-
+[Study Log Archive 이슈 바로가기](https://github.com/Gamangjum-lihou/study-log-archive/issues)
 - 주차별로 생성된 이슈에 매주 일요일까지 댓글로 블로그 링크와 태그를 남겨주세요.
 - 매주 월요일에 이슈의 내용이 리드미에 반영됩니다.
 
